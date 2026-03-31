@@ -1,0 +1,11 @@
+<ModMetaData>
+  <name>Cornbread Mod</name>
+  <author>Jeffrybesus</author>
+  <packageId>Jeffrybesus.CornbreadRIMW</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>
+    Adds a simple cornbread item and recipe to RimWorld.
+  </description>
+</ModMetaData>

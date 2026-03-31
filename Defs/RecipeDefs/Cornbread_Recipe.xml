@@ -1,0 +1,42 @@
+<Defs>
+
+  <RecipeDef>
+    <defName>MakeCornbread</defName>
+    <label>bake cornbread</label>
+    <description>Bake a loaf of cornbread using ground cornmeal.</description>
+
+    <jobString>Baking cornbread.</jobString>
+
+    <workAmount>800</workAmount>
+
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RawCorn</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+
+    <products>
+      <Cornbread>1</Cornbread>
+    </products>
+
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+
+    <recipeUsers>
+      <li>ElectricStove</li>
+      <li>FueledStove</li>
+    </recipeUsers>
+
+  </RecipeDef>
+
+</Defs>

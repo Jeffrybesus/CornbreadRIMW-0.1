@@ -1,0 +1,32 @@
+<Defs>
+
+  <ThingDef ParentName="MealBase">
+    <defName>Cornbread</defName>
+    <label>cornbread</label>
+    <description>A loaf of bread made with cornmeal.</description>
+
+    <graphicData>
+      <texPath>Things/Item/CornbreadRIMW</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+    <statBases>
+      <MarketValue>20</MarketValue>
+      <Nutrition>0.8</Nutrition>
+    </statBases>
+
+    <comps>
+      <li Class="CompProperties_Rottable">
+      <daysToRotStart>2</daysToRotStart>
+      <daysToDessicated>5</daysToDessicated>
+      </li>
+    </comps>
+
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <ingestSound>Meal_Eat</ingestSound>
+    </ingestible>
+
+  </ThingDef>
+
+</Defs>
